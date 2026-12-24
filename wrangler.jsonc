@@ -1,5 +1,5 @@
 {
-  "name": "gudang-snk",
+  "name": "gudang-sni",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./public", "binding": "ASSETS" },
@@ -7,7 +7,7 @@
     {
       "binding": "DB",
       "database_name": "gudang-snk",
-      "database_id": "GANTI_DENGAN_DATABASE_ID"
+      "database_id": "0fedba21-6464-4f86-843f-b6975bf2d6d9"
     }
   ]
 }
